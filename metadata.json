@@ -1,0 +1,6 @@
+{
+  "name": "Lumina AI Video",
+  "description": "A high-performance AI video production studio for creating cinematic content from text using Gemini and Veo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI_VIDEO_GENERATION", "AI_SCRIPTING"]
+}
